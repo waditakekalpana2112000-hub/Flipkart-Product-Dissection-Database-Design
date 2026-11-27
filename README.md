@@ -82,7 +82,7 @@ Key relationships in the schema include:
 
 The following Entity-Relationship (ER) diagram illustrates the normalized database design for the Flipkart platform. It visualizes the 8 core entities, their primary and foreign key attributes, and the relationships supporting user management, seller catalogs, multi-item orders, payments, Ekart logistics tracking, and product reviews.
 
-![Flipkart ER Diagram]Flipkart E-Commerce ER Diagram.png
+![Flipkart ER Diagram](<Flipkart E-Commerce ER Diagram.png>)
 
 ---
 
@@ -103,7 +103,7 @@ The following Entity-Relationship (ER) diagram illustrates the normalized databa
 |------|-------------|
 | `README.md` | Project overview and documentation |
 | `Flipkart-Product-Dissection-Database-Design.pdf` | Complete product dissection and database design report |
-| `Flipkart_ER_Diagram.png` | Normalized Entity-Relationship diagram |
+| `Flipkart E-Commerce ER Diagram.png` | Normalized Entity-Relationship diagram |
 
 ---
 
